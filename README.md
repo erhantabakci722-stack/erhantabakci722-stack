@@ -6,76 +6,68 @@
   </picture>
 </div>
 
-<br />
+```text
+    __  ______  __________  __________  __  _______ __ 
+   / / / / __ \/ ____/ __ \/_  __/ __ \/ / / / ____/ / 
+  / / / / / / / __/ / /_/ / / / / / / / / / / /   / /  
+ / /_/ / /_/ / /___/ _, _/ / / / /_/ / /_/ / /___/_/   
+ \____/_____/_____/_/ |_| /_/  \____/\____/\____(_)    
+                                                       
+```
 
-## ✦ Manifesto
+---
 
-We believe the most powerful creative tools are already in people's hands. Every unused device deserves another purpose. Transforming existing hardware into new creative platforms instead of producing more electronics.
+### About Me
 
-<br />
+- Founder of **UderTouch**
+- Passionate about **Product Design** & **UI/UX**
+- Crafting applications with **React / Next.js / Flutter**
+- Based in **Turkey**
 
-## ✦ Currently Building
+---
 
-**[UderTouch](https://github.com/erhantabakci722-stack/UderTouch)**
-> Giving existing devices a second life. A comprehensive ecosystem including mobile/desktop apps, design systems, and SDKs.
+### Currently Building
 
-**[Tefi](https://github.com/erhantabakci722-stack/Tefi)**
+**[UderTouch](https://github.com/erhantabakci722-stack)**
+> Giving existing devices a second life. Currently building a comprehensive ecosystem including mobile/desktop apps, design systems, and SDKs.
+
+**[Tefi](https://github.com/erhantabakci722-stack)**
 > AI-powered personal growth platform featuring an AI Coach, personal journaling, and daily missions.
 
-<br />
+---
 
-## ✦ Pinned Repositories
-
-- **Touch Motion** *(In Development)* — Fluid animations for touch interfaces.
-- **Tablet Layouts** *(Coming Soon)* — Responsive grid systems for iPad and Android tablets.
-- **Device Frame** *(Coming Soon)* — Elegant mockups for showcasing applications.
-- **Glass Motion** *(In Development)* — Advanced glassmorphism components with motion design.
-
-<br />
-
-## ✦ Tech Architecture
+### Tech Stack & Tools
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flutter-000000?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai&logoColor=white" />
+  <!-- Frontend & Mobile -->
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  
+  <!-- Backend & Services -->
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  
+  <!-- UI/UX & Styling -->
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  
+  <!-- Tools -->
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
 </p>
 
-<br />
 
-## ✦ Metrics
 
+---
 <p align="center">
-  <!-- Contribution Snake -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/erhantabakci722-stack/erhantabakci722-stack/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/erhantabakci722-stack/erhantabakci722-stack/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/erhantabakci722-stack/erhantabakci722-stack/output/github-contribution-grid-snake-dark.svg">
-  </picture>
-</p>
-
-*(Note: Contribution metrics are dynamically updated.)*
-
-<br />
-
-## ✦ Contact
-
-<p align="left">
   <a href="https://www.linkedin.com/in/erhan-tabakçı-457989344/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:erhantabakci722@gmail.com">
-    <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
-
-<br /><br />
-
-<div align="center">
-  <p>──────────────</p>
-  <p>Designed with purpose.</p>
-</div>
