@@ -17,13 +17,6 @@
       </stop>
     </linearGradient>
 
-    <!-- Typing Mask 1 -->
-    <clipPath id="typing1">
-      <rect x="0" y="0" width="0" height="50">
-        <animate attributeName="width" from="0" to="600" dur="1.5s" begin="0.5s" fill="freeze"/>
-      </rect>
-    </clipPath>
-
     <style>
       .ascii { font-family: monospace; font-size: 14px; fill: url(#textGradient); white-space: pre; }
       .term-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 42px; font-weight: bold; fill: #0F172A; }
@@ -79,28 +72,27 @@
       <!-- Greeting -->
       <text y="0" class="term-title">Hi, I'm Erhan.</text>
       
-      <!-- Typing Role -->
-      <g transform="translate(0, 45)" clip-path="url(#typing1)">
+      <!-- Role -->
+      <g transform="translate(0, 45)">
         <text y="0" class="term-subtitle">Founder @ UderTouch &amp; Tefi</text>
       </g>
       
       <g transform="translate(0, 95)">
         <!-- Details Reveal Sequence -->
-        <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="2.5s" fill="freeze"/><text class="label" y="0">Location:</text><text class="value" x="120" y="0">Turkey</text></g>
-        <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="2.8s" fill="freeze"/><text class="label" y="35">Focus:</text><text class="value" x="120" y="35">Building Ecosystems</text></g>
-        <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="3.1s" fill="freeze"/><text class="label" y="70">Passion:</text><text class="value" x="120" y="70">Premium UI/UX Design</text></g>
-        <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="3.4s" fill="freeze"/><text class="label" y="105">Email:</text><text class="value" x="120" y="105">erhantabakci722@gmail.com</text></g>
+        <g><text class="label" y="0">Location:</text><text class="value" x="120" y="0">Turkey</text></g>
+        <g><text class="label" y="35">Focus:</text><text class="value" x="120" y="35">Building Ecosystems</text></g>
+        <g><text class="label" y="70">Passion:</text><text class="value" x="120" y="70">Premium UI/UX Design</text></g>
+        <g><text class="label" y="105">Email:</text><text class="value" x="120" y="105">erhantabakci722@gmail.com</text></g>
       </g>
 
       <!-- Skills Section -->
-      <g transform="translate(0, 245)" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur="1s" begin="3.8s" fill="freeze"/>
+      <g transform="translate(0, 245)">
         <text class="label" y="0">Tech Stack &amp; Skills</text>
         
         <!-- Skill Pills (Light mode colors) -->
         <!-- Row 1 -->
         <g transform="translate(0, 20)" class="pill"><rect width="80" height="32" rx="16" fill="rgba(15,23,42,0.05)" stroke="rgba(15,23,42,0.1)"/><text x="40" y="21" text-anchor="middle" class="pill-text">Flutter</text></g>
-        <g transform="translate(90, 20)" class="pill"><rect width="100" height="32" rx="16" fill="rgba(15,23,42,0.05)" stroke="rgba(15,23,42,0.1)"/><text x="50" y="21" text-anchor="middle" class="pill =text">TypeScript</text></g>
+        <g transform="translate(90, 20)" class="pill"><rect width="100" height="32" rx="16" fill="rgba(15,23,42,0.05)" stroke="rgba(15,23,42,0.1)"/><text x="50" y="21" text-anchor="middle" class="pill-text">TypeScript</text></g>
         <g transform="translate(200, 20)" class="pill"><rect width="70" height="32" rx="16" fill="rgba(15,23,42,0.05)" stroke="rgba(15,23,42,0.1)"/><text x="35" y="21" text-anchor="middle" class="pill-text">React</text></g>
         <g transform="translate(280, 20)" class="pill"><rect width="85" height="32" rx="16" fill="rgba(15,23,42,0.05)" stroke="rgba(15,23,42,0.1)"/><text x="42.5" y="21" text-anchor="middle" class="pill-text">Next.js</text></g>
         <g transform="translate(375, 20)" class="pill"><rect width="90" height="32" rx="16" fill="rgba(15,23,42,0.05)" stroke="rgba(15,23,42,0.1)"/><text x="45" y="21" text-anchor="middle" class="pill-text">Firebase</text></g>
