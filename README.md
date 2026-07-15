@@ -26,10 +26,10 @@ We believe the most powerful creative tools are already in people's hands. Every
 
 ## ✦ Pinned Repositories
 
-- **Touch Motion** — Fluid animations for touch interfaces.
-- **Tablet Layouts** — Responsive grid systems for iPad and Android tablets.
-- **Device Frame** — Elegant mockups for showcasing applications.
-- **Glass Motion** — Advanced glassmorphism components with motion design.
+- **Touch Motion** *(In Development)* — Fluid animations for touch interfaces.
+- **Tablet Layouts** *(Coming Soon)* — Responsive grid systems for iPad and Android tablets.
+- **Device Frame** *(Coming Soon)* — Elegant mockups for showcasing applications.
+- **Glass Motion** *(In Development)* — Advanced glassmorphism components with motion design.
 
 <br />
 
@@ -47,7 +47,7 @@ We believe the most powerful creative tools are already in people's hands. Every
 
 <br />
 
-## ✦ Metrics & Analytics
+## ✦ Metrics
 
 <p align="center">
   <!-- Contribution Snake -->
@@ -58,12 +58,7 @@ We believe the most powerful creative tools are already in people's hands. Every
   </picture>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=erhantabakci722-stack&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="WakaTime Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=erhantabakci722-stack&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="Top Languages" width="48%" />
-</p>
-
-*(Note: If stats fail to load, it is due to a temporary global rate limit on the metrics provider.)*
+*(Note: Contribution metrics are dynamically updated.)*
 
 <br />
 
@@ -82,6 +77,5 @@ We believe the most powerful creative tools are already in people's hands. Every
 
 <div align="center">
   <p>──────────────</p>
-  <img src="https://komarev.com/ghpvc/?username=erhantabakci722-stack&label=Views&color=000000&style=flat" alt="Visitor Counter" />
   <p>Designed with purpose.</p>
 </div>
